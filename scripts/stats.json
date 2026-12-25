@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "source": "GitHub REST API (commit counts) + owning repos' live status.json on main (test counts, raw.githubusercontent.com)",
   "repos": [
     {
       "name": "finance-research-agents",
       "short": "agents",
-      "commits": 253,
+      "commits": 254,
       "tests": null
     },
     {
       "name": "investment-analyst-toolkit",
       "short": "toolkit",
-      "commits": 707,
+      "commits": 709,
       "tests": 2438
     },
     {
@@ -48,7 +48,7 @@
   "totals": {
     "finance_repos": 7,
     "programme_repos_incl_profile": 8,
-    "commits_finance_repos": 1194,
+    "commits_finance_repos": 1197,
     "tests_total": 2600,
     "agents": 41,
     "runbooks": 12
